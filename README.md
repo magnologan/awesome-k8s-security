@@ -463,6 +463,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Runtime Radar - An open-source solution for monitoring runtime security events in containerized environments](https://github.com/Runtime-Radar/runtime-radar)
 
+[k8s-guardian - Checks manifests, Helm charts and Kustomize overlays against security and reliability rules, and exports the same rules as ValidatingAdmissionPolicies or Kyverno policies](https://github.com/andronaft/k8s-guardian)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

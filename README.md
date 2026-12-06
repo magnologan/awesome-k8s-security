@@ -385,6 +385,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Draugr - Checks a live cluster against the CIS Benchmark, natively or through kube-bench, scans the images a namespace runs, and ranks each finding by the component's exposure and criticality](https://github.com/draugr-dev/draugr)
 
+[OSV Supply Chain Vulnerabilities MCP - Open-source Model Context Protocol server for querying live Google OSV.dev vulnerability records across container images and package ecosystems with zero API keys](https://github.com/theluckystrike/osv-supply-chain-vulnerabilities-mcp)
+
 [trivy](https://github.com/aquasecurity/trivy)
 
 [MKIT](https://github.com/darkbitio/mkit)

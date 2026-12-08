@@ -190,6 +190,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Abusing Argo CD, Helm, and Artifact Hub: An Analysis of Supply Chain Attacks in Cloud-Native Applications](https://www.trendmicro.com/vinfo/us/security/news/vulnerabilities-and-exploits/abusing-argo-cd-helm-and-artifact-hub-an-analysis-of-supply-chain-attacks-in-cloud-native-applications)
 
+[Port 6443 Kubernetes API: Tokens, Secrets, and Cluster Admin](https://en.hackita.it/articoli/porta-6443-kubernetes-api/) — A practical assessment reference covering exposed Kubernetes API servers, ServiceAccount tokens, RBAC checks, secret access, and paths to cluster-admin privileges.
+
 ## Books
 
 [Hacking Kubernetes by Andrew Martin, Michael Hausenblas](https://learning.oreilly.com/library/view/hacking-kubernetes/9781492081722/)

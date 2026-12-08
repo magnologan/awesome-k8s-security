@@ -463,6 +463,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Runtime Radar - An open-source solution for monitoring runtime security events in containerized environments](https://github.com/Runtime-Radar/runtime-radar)
 
+[shipvet - Zero-dependency local-first CLI, MCP server, and non-root OCI container scanner that catches insecure Kubernetes pod securityContext flags (privileged, hostNetwork, hostPID, hostIPC, allowPrivilegeEscalation, runAsUser: 0), Docker Compose socket/privileged mounts, Terraform/GHA flaws, hardcoded secrets, and 7-ecosystem slopsquatting offline](https://github.com/bradley0710/shipvet)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

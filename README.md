@@ -439,6 +439,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [ReleaseRun K8s YAML Security Linter](https://releaserun.com/tools/kubernetes-security-linter/)
 
+[InfraForge Kubernetes manifest check - checks pasted YAML against the Pod Security Standards and flags plain-text secrets and latest tags, plus removed API versions, in the browser](https://infraforge.agency/tools/kubernetes-manifest-check/)
+
 [Audit Radar](https://github.com/vsenatorov/auditvision)
 
 [vens - Prioritize vulnerabilities by real risk, not just CVSS. Takes a Trivy or Grype scan and scores each CVE based on your system's actual context.](https://github.com/venslabs/vens) 

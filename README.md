@@ -479,6 +479,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Kubernetes é seguro por default ou à prova de má configuração?](https://p0ssuidao.medium.com/kubernetes-%C3%A9-seguro-por-default-ou-aprova-de-m%C3%A1-configura%C3%A7%C3%A3o-9d3bccc2f342) 🇧🇷
 
+[Misconfigured by Default: The Prevalence, Validity, and Tool Coverage of Kubernetes Misconfigurations in the Wild](https://doi.org/10.5281/zenodo.24297704) - Empirical study of misconfiguration prevalence and scanner validity across 16,243 real-world manifests, with an open benchmark of 457 adjudicated findings for evaluating manifest scanners: https://doi.org/10.5281/zenodo.24843938
+
 ## Podcasts
 
 [TGI Kubernetes](https://www.youtube.com/playlist?list=PL7bmigfV0EqQzxcNpmcdTJ9eFRPBe-iZa)

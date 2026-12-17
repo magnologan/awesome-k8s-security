@@ -489,6 +489,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [KestreLynx - Scans the images of running workloads with Trivy and creates pull requests that update image tags in Kubernetes manifests, Kustomize, and Helm values to fixed versions](https://github.com/kitsunetrail/kestrelynx)
 
+[tiny - Run Claude Code and Codex as credential-less Kubernetes pods behind a default-deny egress policy](https://github.com/tiny-systems/tiny)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

@@ -473,6 +473,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [can-i-lose-data - Shows which PersistentVolumeClaims a ServiceAccount can destroy beyond recovery, joining RBAC with reclaim policies, snapshots and Velero backups](https://github.com/mochiwright/can-i-lose-data)
 
+[kubestale - Detect workloads still running on a rotated Secret or ConfigMap](https://github.com/Tunaycel/kubestale)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

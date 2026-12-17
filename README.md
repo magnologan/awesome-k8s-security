@@ -477,6 +477,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [BlastGuard - Traces a CVE through package, image, workload, Service and Ingress to an explainable ALLOW / WARN / QUARANTINE / BLOCK decision, using SBOM, scanner output, runtime reachability and VEX inputs](https://github.com/justrunme/blastguard)
 
+[Krawl - Web honeypot for clusters, deployable with a Helm chart, that flags and bans IPs probing exposed web services](https://github.com/BlessedRebuS/Krawl)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

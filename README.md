@@ -413,9 +413,13 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kubectl-who-can](https://github.com/aquasecurity/kubectl-who-can)
 
+[Kubesplaining - Builds multi-hop RBAC privilege-escalation paths from each subject to cluster-admin, node escape and kube-system secrets, with the evidence and remediation for each step, as HTML, JSON, CSV and SARIF reports](https://github.com/0hardik1/kubesplaining)
+
 [Kubernetes Security - Best Practice Guide](https://github.com/freach/kubernetes-security-best-practice)
 
 [External Secrets](https://github.com/external-secrets/external-secrets)
+
+[Myelin](https://github.com/akashbhujbalwebsite/myelin) - Kubernetes operator for Git-safe secret encryption and automatic per-secret RBAC reconciliation with continuous drift correction.
 
 [kubescape](https://github.com/armosec/kubescape)
 
@@ -463,6 +467,26 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Runtime Radar - An open-source solution for monitoring runtime security events in containerized environments](https://github.com/Runtime-Radar/runtime-radar)
 
+[suppline - Self-hosted gate for third-party images: mirrors them into your registry, rescans every digest with Trivy, fails critical, CISA KEV or known-malicious findings, and signs verdicts Kyverno verifies at admission](https://github.com/daimoniac/suppline)
+
+[k8s-image-allowlist - Helm chart that pins each namespace to the image repositories it may run, using a ValidatingAdmissionPolicy: no controller, webhook or CRDs](https://github.com/wille/k8s-image-allowlist)
+
+[can-i-lose-data - Shows which PersistentVolumeClaims a ServiceAccount can destroy beyond recovery, joining RBAC with reclaim policies, snapshots and Velero backups](https://github.com/mochiwright/can-i-lose-data)
+
+[kubestale - Detect workloads still running on a rotated Secret or ConfigMap](https://github.com/Tunaycel/kubestale)
+
+[BlastGuard - Traces a CVE through package, image, workload, Service and Ingress to an explainable ALLOW / WARN / QUARANTINE / BLOCK decision, using SBOM, scanner output, runtime reachability and VEX inputs](https://github.com/justrunme/blastguard)
+
+[Krawl - Web honeypot for clusters, deployable with a Helm chart, that flags and bans IPs probing exposed web services](https://github.com/BlessedRebuS/Krawl)
+
+[tcpcat - Scans your nodes from outside, names the pod, Service or container behind each open port, and checks for anonymous kubelet access](https://github.com/NycolazSec/tcpcat)
+
+[Protem - Just-in-time privileged access for Kubernetes: time-bound, approval-gated RBAC across clusters, removed automatically when it expires](https://github.com/iLLeniumStudios/protem)
+
+[kubedelos - Scan the images running in a cluster with Trivy and rank findings by exposure and known exploitation](https://github.com/k8s-servant/kubedelos)
+
+[CloudGraph](https://github.com/TroubieD3v/CloudGraph) - Offline attack path analysis for Docker Compose, Kubernetes (including RBAC and NetworkPolicy) and AWS Terraform: builds a graph, applies 41 rules, simulates fixes and exports SARIF.
+
 [KestreLynx - Scans the images of running workloads with Trivy and creates pull requests that update image tags in Kubernetes manifests, Kustomize, and Helm values to fixed versions](https://github.com/kitsunetrail/kestrelynx)
 
 ## Papers
@@ -480,6 +504,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 [CIS Kubernetes Benchmark](https://www.cisecurity.org/benchmark/kubernetes/)
 
 [Kubernetes é seguro por default ou à prova de má configuração?](https://p0ssuidao.medium.com/kubernetes-%C3%A9-seguro-por-default-ou-aprova-de-m%C3%A1-configura%C3%A7%C3%A3o-9d3bccc2f342) 🇧🇷
+
+[Misconfigured by Default: The Prevalence, Validity, and Tool Coverage of Kubernetes Misconfigurations in the Wild](https://doi.org/10.5281/zenodo.24297704) - Empirical study of misconfiguration prevalence and scanner validity across 16,243 real-world manifests, with an open benchmark of 457 adjudicated findings for evaluating manifest scanners: https://doi.org/10.5281/zenodo.24843938
 
 ## Podcasts
 

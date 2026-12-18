@@ -497,6 +497,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kube-belay - Dry-runs an AI agent's kubectl or Helm write on the API server before it runs, shows in plain words what would break, and waits for your approval](https://github.com/andronaft/kube-belay)
 
+[workflow-and-manifest-check - A GitHub Action that checks Kubernetes manifests on every pull request for removed API versions, privileged containers, hostNetwork, privilege escalation, running as root and unpinned images](https://github.com/infraforge-agency/workflow-and-manifest-check)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

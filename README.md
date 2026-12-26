@@ -497,6 +497,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kube-belay - Dry-runs an AI agent's kubectl or Helm write on the API server before it runs, shows in plain words what would break, and waits for your approval](https://github.com/andronaft/kube-belay)
 
+[remmap-kyverno-policies - 12 Kyverno ClusterPolicies for Kubernetes workload security, aligned with Pod Security Standards and CIS Kubernetes Benchmark guidance, with 118 offline CLI test cases](https://github.com/remmapai/remmap-kyverno-policies)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

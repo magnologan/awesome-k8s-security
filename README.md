@@ -387,6 +387,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [Draugr - Checks a live cluster against the CIS Benchmark, natively or through kube-bench, scans the images a namespace runs, and ranks each finding by the component's exposure and criticality](https://github.com/draugr-dev/draugr)
 
+[docker-k8s-security-mcp - Zero-dependency offline MIT MCP server auditing Dockerfiles, Docker Compose files, and Kubernetes manifests against CIS/NSA checks with secret redaction and SARIF 2.1.0 export](https://github.com/R7lab/docker-k8s-security-mcp)
+
 [trivy](https://github.com/aquasecurity/trivy)
 
 [MKIT](https://github.com/darkbitio/mkit)

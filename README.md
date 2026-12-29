@@ -497,6 +497,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kube-belay - Dry-runs an AI agent's kubectl or Helm write on the API server before it runs, shows in plain words what would break, and waits for your approval](https://github.com/andronaft/kube-belay)
 
+[Perspective Video Safety Gate MCP - Zero-key MCP content-safety & Perspective-v1alpha1 migration gate with K8s/Cloud Run IDE Doctor, CycloneDX SBOM attestation, SRE circuit-breaker audit logs, and polyglot webhook connectors (HOL Plugin Scanner 100/100)](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

@@ -497,6 +497,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kube-belay - Dry-runs an AI agent's kubectl or Helm write on the API server before it runs, shows in plain words what would break, and waits for your approval](https://github.com/andronaft/kube-belay)
 
+[Dependency Radar - Local-first dependency vulnerability scanner (SCA): traces each vulnerable package back to the direct dependency that pins it, with CLI output for pipelines and a fresh-scan check that the fix landed](https://github.com/phil-on1407/dependency-radar)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)

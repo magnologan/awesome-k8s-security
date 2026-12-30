@@ -238,6 +238,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 - [CKS Self-Study Course](https://rx-m.com/cks-self-study-course/) - free course to practice for the CKS exam
 
+- [CKS hands-on](https://itdrills.com/books/cks) - free hands-on course on your own kubeadm cluster to practice for the CKS exam, with a timed practice exam
+
 - [Certified Cloud Native Security Expert - CCNSE](https://www.practical-devsecops.com/certified-cloud-native-security-expert/)
 
 - [Certified Container Security Expert - CCSE](https://www.practical-devsecops.com/certified-container-security-expert/)

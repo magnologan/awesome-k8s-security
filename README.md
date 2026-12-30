@@ -497,6 +497,8 @@ To understand about Kubernetes Security you first need to understand the basics 
 
 [kube-belay - Dry-runs an AI agent's kubectl or Helm write on the API server before it runs, shows in plain words what would break, and waits for your approval](https://github.com/andronaft/kube-belay)
 
+[CertCliff 2027 - Zero-dependency offline TLS certificate and Kubernetes cert-manager.io/v1 YAML auditor for CA/B Forum SC-081v3 100-day validity limits and Chrome 164+ ECDSA P-256 CA distrust, with SARIF 2.1.0 output and ACME ARI remediation](https://github.com/NGrey9/certcliff-2027)
+
 ## Papers
 
 [Kubernetes Security Assessment - Final Report - May 2019](https://github.com/kubernetes/community/blob/master/sig-security/security-audit-2019/findings/Kubernetes%20Final%20Report.pdf)
